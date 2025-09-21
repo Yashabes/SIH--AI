@@ -1,0 +1,7 @@
+Flask
+SQLAlchemy
+requests
+sentence-transformers
+pinecone-client
+python-dotenv
+APScheduler
